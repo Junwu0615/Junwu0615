@@ -123,7 +123,7 @@
 
 > 📦 311.5 kB Used in GitHub's Storage 
  > 
-> 🏆 2,755 Contributions in the Year 2026
+> 🏆 2,756 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -134,8 +134,8 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                476 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.37 % 
-🌆 Daytime                1112 commits        ██████░░░░░░░░░░░░░░░░░░░   24.22 % 
+🌞 Morning                476 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.36 % 
+🌆 Daytime                1113 commits        ██████░░░░░░░░░░░░░░░░░░░   24.23 % 
 🌃 Evening                1764 commits        ██████████░░░░░░░░░░░░░░░   38.41 % 
 🌙 Night                  1240 commits        ███████░░░░░░░░░░░░░░░░░░   27.00 % 
 ```
@@ -143,8 +143,8 @@
 
 ```text
 Monday                   678 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.76 % 
-Tuesday                  572 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.46 % 
-Wednesday                607 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.22 % 
+Tuesday                  572 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.45 % 
+Wednesday                608 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.24 % 
 Thursday                 571 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.43 % 
 Friday                   700 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.24 % 
 Saturday                 704 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.33 % 
@@ -158,37 +158,23 @@ Sunday                   760 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-HTML                     2 hrs 56 mins       █████████████░░░░░░░░░░░░   53.37 % 
-Markdown                 1 hr 18 mins        ██████░░░░░░░░░░░░░░░░░░░   23.64 % 
-Text                     30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.15 % 
-GitIgnore file           21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.52 % 
-Image (svg)              17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.27 % 
+HTML                     1 hr 49 mins        ████████████████████░░░░░   81.94 % 
+Image (svg)              17 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.07 % 
+JSON                     2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.10 % 
+Other                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.40 % 
+Markdown                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 % 
 
 🔥 Editors: 
-PyCharm                  5 hrs 31 mins       █████████████████████████   100.00 % 
+PyCharm                  2 hrs 13 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  5 hrs 31 mins       █████████████████████████   100.00 % 
+Windows                  2 hrs 13 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 45 mins (13.78%)
-
-✍️ 0 lines written by AI, 585 lines written by hand (0.0% AI-written)
-
-🔤 0 Input Tokens, 0 Output Tokens
-
-💵 $0.00 Estimated AI Cost This Week
-
-🧠 1 AI Sessions, 2 AI Prompts
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📄 Detailed Prompter — average 1,344 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in Python** 
@@ -204,7 +190,7 @@ Jupyter Notebook         1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 01/12/2026 15:10:11 UTC
+ Last Updated on 02/12/2026 20:53:22 UTC
 <!--END_SECTION:waka-->
 </details>
 
