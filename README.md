@@ -117,38 +117,38 @@
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-18-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-932.86%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-933.85%20thousand%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 311.5 kB Used in GitHub's Storage 
+> 📦 311.6 kB Used in GitHub's Storage 
  > 
-> 🏆 2,756 Contributions in the Year 2026
+> 🏆 2,764 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
-> 📜 49 Public Repositories 
+> 📜 50 Public Repositories 
  > 
 > 🔑 17 Private Repositories 
  > 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                476 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.36 % 
-🌆 Daytime                1113 commits        ██████░░░░░░░░░░░░░░░░░░░   24.23 % 
-🌃 Evening                1764 commits        ██████████░░░░░░░░░░░░░░░   38.41 % 
-🌙 Night                  1240 commits        ███████░░░░░░░░░░░░░░░░░░   27.00 % 
+🌞 Morning                476 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.35 % 
+🌆 Daytime                1113 commits        ██████░░░░░░░░░░░░░░░░░░░   24.20 % 
+🌃 Evening                1765 commits        ██████████░░░░░░░░░░░░░░░   38.37 % 
+🌙 Night                  1246 commits        ███████░░░░░░░░░░░░░░░░░░   27.09 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   678 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.76 % 
-Tuesday                  572 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.45 % 
-Wednesday                608 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.24 % 
-Thursday                 571 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.43 % 
-Friday                   700 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.24 % 
-Saturday                 704 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.33 % 
-Sunday                   760 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.55 % 
+Monday                   678 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.74 % 
+Tuesday                  572 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.43 % 
+Wednesday                608 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.22 % 
+Thursday                 572 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.43 % 
+Friday                   706 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.35 % 
+Saturday                 704 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.30 % 
+Sunday                   760 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.52 % 
 ```
 
 
@@ -158,17 +158,16 @@ Sunday                   760 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-HTML                     1 hr 49 mins        ████████████████████░░░░░   81.94 % 
-Image (svg)              17 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.07 % 
-JSON                     2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.10 % 
-Other                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.40 % 
-Markdown                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 % 
+HTML                     53 mins             ██████████████████░░░░░░░   73.87 % 
+Image (svg)              17 mins             ██████░░░░░░░░░░░░░░░░░░░   24.10 % 
+Markdown                 1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.02 % 
+JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔥 Editors: 
-PyCharm                  2 hrs 13 mins       █████████████████████████   100.00 % 
+PyCharm                  1 hr 12 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  2 hrs 13 mins       █████████████████████████   100.00 % 
+Windows                  1 hr 12 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -180,17 +179,17 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in Python** 
 
 ```text
-Python                   47 repos            █████████████████████░░░░   82.46 % 
-PowerShell               3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
-Makefile                 3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
-HTML                     2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.51 % 
-Jupyter Notebook         1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.75 % 
+Python                   47 repos            ████████████████████░░░░░   81.03 % 
+PowerShell               3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.17 % 
+Makefile                 3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.17 % 
+Shell                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.72 % 
+Jupyter Notebook         1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.72 % 
 ```
 
 
 
 
- Last Updated on 02/12/2026 20:53:22 UTC
+ Last Updated on 04/12/2026 00:32:08 UTC
 <!--END_SECTION:waka-->
 </details>
 
