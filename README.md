@@ -14,34 +14,31 @@
 </div>
 
 <div align="center">
-    <table>
-        <tr>
-          <td align="center">
-            <img alt="Hello Visitor" width="150" height="22" src="https://visitor-badge.laobi.icu/badge?page_id=Junwu0615.Junwu0615&color=blueviolet&title=Hello%20Visitor">
-          </td>
-          <td align="center">
-            <a href="https://junwu0615.github.io" target="_blank">
-              <img src="https://img.shields.io/badge/Portfolio-E42C51?style=for-the-badge&logoColor=white" alt="Portfolio">
-            </a>
-          </td>
-          <td align="center">
-            <a href="https://github.com/Junwu0615/Junwu0615-Analytics" target="_blank">
-              <img src="https://img.shields.io/badge/Analytics-DB3729?style=for-the-badge&logoColor=white" alt="Analytics">
-              <!-- <img src="https://img.shields.io/badge/Analytics-0792ac?style=for-the-badge&logoColor=white" alt="Analytics"> -->
-            </a>
-          </td>
-          <td align="center">
-            <a href="https://www.linkedin.com/in/pc-wu-16a1602a7/" target="_blank">
-              <img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logoColor=white" alt="LinkedIn">
-            </a>
-          </td>
-          <td align="center">
-            <a href="https://www.cake.me/me/Ping-Chun-Wu" target="_blank">
-              <img src="https://img.shields.io/badge/Cake-14AE5C?style=for-the-badge&logoColor=white" alt="Cake">
-            </a>
-          </td>
-        </tr>
-    </table>
+    <!-- Professional Profiles -->
+    <p>
+        <img alt="Hello Visitor" src="https://komarev.com/ghpvc/?username=Junwu0615&label=Hello%20Visitor&color=0891B2&style=for-the-badge&base=6702">
+        <a href="https://www.linkedin.com/in/pc-wu-16a1602a7/">
+            <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn">
+        </a>
+        <a href="https://www.cake.me/me/Ping-Chun-Wu">
+            <img src="https://img.shields.io/badge/Cake-14AE5C?style=for-the-badge" alt="Cake">
+        </a>
+    </p>
+    <!-- Engineering Portfolio -->
+    <p>
+        <a href="https://junwu0615.github.io/">
+            <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge" alt="Portfolio">
+        </a>
+        <a href="https://junwu0615.github.io/Platform-Genesis/">
+            <img src="https://img.shields.io/badge/Platform_Genesis-155E75?style=for-the-badge" alt="Platform Genesis">
+        </a>
+        <a href="https://junwu0615.github.io/AI-Driven-SDLC/">
+            <img src="https://img.shields.io/badge/AI--Driven_SDLC-4338CA?style=for-the-badge" alt="AI-Driven SDLC">
+        </a>
+        <a href="https://github.com/Junwu0615/Junwu0615-Analytics">
+            <img src="https://img.shields.io/badge/Analytics-DB3729?style=for-the-badge" alt="Analytics">
+        </a>
+    </p>
 </div>
 
 <img alt="waving2" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer">
@@ -58,32 +55,7 @@
 
 <img alt="gif3" width="850" height="350" src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif">
 
-<br><br>
-
-<table width='1000' align="center">
-<tr> <th> <a href="https://github.com/Junwu0615/Platform-Genesis">Platform Genesis Universe</a> </th> </tr>
-<td>
-
-<p align="center">
-  <img src="./assets/svg/Architecture-Diagram-v4.2.svg" style="background-color: #ffffff; padding: 1px; border-radius: 4px;" />
-</p>
-
-<!-- Platform Genesis Universe -->
-| <div style='width: 230px'> _**Sub-Project**_ </div> | <div style='width: 300px'> _**Tech Stack**_ </div> |
-|:--|:--|
-| [_**PG - Core**_](https://github.com/Junwu0615/PG-Core) | `Kubernetes` `GitOps` `Observability` `Infrastructure as Code`<br>`Secrets Management` |
-| [_**PG - Synapse**_](https://github.com/Junwu0615/PG-Synapse) | `Airflow` `Kafka` `CDC` `Iceberg` `Lakehouse` |
-| [_**PG - Cortex**_](https://github.com/Junwu0615/PG-Cortex) | `MLflow` `Kubeflow` `Ray` `LLMOps` `Model Serving` |
-| [_**PG - Sentinel**_](https://github.com/Junwu0615/PG-Sentinel) | `AIOps` `Chaos Engineering` `Reliability` `Auto Remediation` |
-| [_**PG - Infrastructure**_](https://github.com/Junwu0615/PG-Infrastructure) | `GKE` `Kubernetes` `Terraform` `Ansible` `Docker` `Makefile` |
-| [_**PG - APP-Core**_](https://github.com/Junwu0615/PG-APP-Core) | `PG-Shared-Lib` `Python` |
-| [_**PG - Shared-Lib**_](https://github.com/Junwu0615/PG-Shared-Lib) | `EntryPoint` `Logger` `MqttServer`<br>`KafkaConsumerManager` `KafkaProducerManager` |
-| [_**PG - Edge-Container**_](https://github.com/Junwu0615/PG-Edge-Container) | `PG-APP-Core` `MQTT` `SQLite` |
-| [_**PG - Airflow-DAGs**_](https://github.com/Junwu0615/PG-Airflow-DAGs) | `Airflow` `DAGs` |
-| [_**PG - Analytics**_](https://github.com/Junwu0615/PG-Analytics) | `GitHub Traffic` `Repository Metrics` `Growth Trend`<br>`Historical Statistics` |
-
-</td> </table>
-
+<br>
 <br>
 
 <!-- Other -->
