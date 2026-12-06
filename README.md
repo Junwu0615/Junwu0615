@@ -30,13 +30,13 @@
             <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge" alt="Portfolio">
         </a>
         <a href="https://junwu0615.github.io/Platform-Genesis/">
-            <img src="https://img.shields.io/badge/Platform_Genesis-155E75?style=for-the-badge" alt="Platform Genesis">
+            <img src="https://img.shields.io/badge/Platform_Engineering-155E75?style=for-the-badge" alt="Platform Genesis">
         </a>
         <a href="https://junwu0615.github.io/AI-Driven-SDLC/">
             <img src="https://img.shields.io/badge/AI--Driven_SDLC-4338CA?style=for-the-badge" alt="AI-Driven SDLC">
         </a>
         <a href="https://github.com/Junwu0615/Junwu0615-Analytics">
-            <img src="https://img.shields.io/badge/Analytics-DB3729?style=for-the-badge" alt="Analytics">
+            <img src="https://img.shields.io/badge/Repo_Analytics-DB3729?style=for-the-badge" alt="Analytics">
         </a>
     </p>
 </div>
