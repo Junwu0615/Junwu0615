@@ -83,11 +83,11 @@
 <br>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-627%20hrs%2043%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-629%20hrs%2022%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-45%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-18-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-25-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.01%20million%20lines%20of%20code-blue?style=flat)
 
@@ -95,7 +95,7 @@
 
 > 📦 318.0 kB Used in GitHub's Storage 
  > 
-> 🏆 2,821 Contributions in the Year 2026
+> 🏆 2,827 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -106,21 +106,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                506 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.67 % 
-🌆 Daytime                1155 commits        ██████░░░░░░░░░░░░░░░░░░░   24.36 % 
-🌃 Evening                1782 commits        █████████░░░░░░░░░░░░░░░░   37.58 % 
-🌙 Night                  1299 commits        ███████░░░░░░░░░░░░░░░░░░   27.39 % 
+🌞 Morning                508 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.70 % 
+🌆 Daytime                1156 commits        ██████░░░░░░░░░░░░░░░░░░░   24.35 % 
+🌃 Evening                1785 commits        █████████░░░░░░░░░░░░░░░░   37.59 % 
+🌙 Night                  1299 commits        ███████░░░░░░░░░░░░░░░░░░   27.36 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   678 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.30 % 
-Tuesday                  572 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.06 % 
-Wednesday                611 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.88 % 
-Thursday                 587 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.38 % 
-Friday                   760 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.03 % 
-Saturday                 717 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.12 % 
-Sunday                   817 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.23 % 
+Monday                   680 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.32 % 
+Tuesday                  572 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.05 % 
+Wednesday                611 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.87 % 
+Thursday                 587 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.36 % 
+Friday                   760 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.01 % 
+Saturday                 717 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.10 % 
+Sunday                   821 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.29 % 
 ```
 
 
@@ -130,17 +130,17 @@ Sunday                   817 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Markdown                 3 hrs 22 mins       █████████████████░░░░░░░░   69.00 % 
-HTML                     53 mins             █████░░░░░░░░░░░░░░░░░░░░   18.21 % 
-Image (svg)              17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.94 % 
-JSON                     8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.80 % 
-GitIgnore file           3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.07 % 
+Markdown                 4 hrs 30 mins       ██████████████░░░░░░░░░░░   57.50 % 
+HTML                     1 hr 23 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.80 % 
+JSON                     55 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.83 % 
+Shell Script             18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.96 % 
+YAML                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.30 % 
 
 🔥 Editors: 
-PyCharm                  4 hrs 53 mins       █████████████████████████   100.00 % 
+PyCharm                  7 hrs 49 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  4 hrs 53 mins       █████████████████████████   100.00 % 
+Windows                  7 hrs 49 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -162,7 +162,7 @@ C#                       1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 06/12/2026 06:41:48 UTC
+ Last Updated on 07/12/2026 07:11:33 UTC
 <!--END_SECTION:waka-->
 </details>
 
