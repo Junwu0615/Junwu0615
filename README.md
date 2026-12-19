@@ -95,7 +95,7 @@
 
 > 📦 365.0 kB Used in GitHub's Storage 
  > 
-> 🏆 2,922 Contributions in the Year 2026
+> 🏆 2,925 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -106,21 +106,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                527 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.46 % 
-🌆 Daytime                1309 commits        ██████░░░░░░░░░░░░░░░░░░░   23.50 % 
-🌃 Evening                2187 commits        ██████████░░░░░░░░░░░░░░░   39.26 % 
-🌙 Night                  1547 commits        ███████░░░░░░░░░░░░░░░░░░   27.77 % 
+🌞 Morning                528 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.47 % 
+🌆 Daytime                1310 commits        ██████░░░░░░░░░░░░░░░░░░░   23.51 % 
+🌃 Evening                2188 commits        ██████████░░░░░░░░░░░░░░░   39.26 % 
+🌙 Night                  1547 commits        ███████░░░░░░░░░░░░░░░░░░   27.76 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   776 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.93 % 
-Tuesday                  671 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.05 % 
-Wednesday                696 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
-Thursday                 701 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.59 % 
-Friday                   894 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.05 % 
-Saturday                 902 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.19 % 
-Sunday                   930 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.70 % 
+Monday                   776 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.92 % 
+Tuesday                  671 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.04 % 
+Wednesday                696 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.49 % 
+Thursday                 701 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.58 % 
+Friday                   896 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.08 % 
+Saturday                 903 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.20 % 
+Sunday                   930 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.69 % 
 ```
 
 
@@ -130,17 +130,17 @@ Sunday                   930 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Markdown                 3 hrs 51 mins       ████████████████████░░░░░   81.52 % 
-HTML                     23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.19 % 
-JSON                     11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.92 % 
-JSON-lines               8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.15 % 
-Image (svg)              8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.13 % 
+Markdown                 1 hr 35 mins        ████████████████████░░░░░   78.16 % 
+JSON                     11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.10 % 
+Image (svg)              8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
+HTML                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.38 % 
+GitIgnore file           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
 
 🔥 Editors: 
-PyCharm                  4 hrs 43 mins       █████████████████████████   100.00 % 
+PyCharm                  2 hrs 2 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  4 hrs 43 mins       █████████████████████████   100.00 % 
+Windows                  2 hrs 2 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -162,7 +162,7 @@ C#                       1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 18/12/2026 04:42:12 UTC
+ Last Updated on 19/12/2026 04:33:32 UTC
 <!--END_SECTION:waka-->
 </details>
 
